@@ -1,0 +1,28 @@
+{
+    "users": [
+        {
+            "name": "Alex",
+            "email": "alex@gmail.com"
+        },
+        {
+            "name": "Alex",
+            "email": "alex@gmail.com"
+        }
+    ],
+    "projects": [
+        {
+            "user": "Alex",
+            "title": "CLI Tool",
+            "description": "Final Python Project",
+            "due_date": "2026-07-01",
+            "tasks": [
+                {
+                    "id": 1,
+                    "title": "Implement add-task",
+                    "assigned_to": "Alex",
+                    "status": "Completed"
+                }
+            ]
+        }
+    ]
+}
